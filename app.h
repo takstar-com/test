@@ -27,8 +27,5 @@ void app_bt_init(void);
 
 
 
-void app_key_scan_task(void);
-
-
 
 #endif /* VENDOR__PROJ_DUALMODE_DONGLE__APP_H_ */
